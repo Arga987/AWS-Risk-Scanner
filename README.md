@@ -10,11 +10,10 @@ By consolidating security findings and remediation guidance in one place, the sc
 
 # 2. Application Preview
 
+Deployed Project link - https://master.d6tdfh8utn5lg.amplifyapp.com
+
 ## 2.1 Desktop View
 
-> Demo Video
-
-Link has to be made
 
 > Light Mode
 
